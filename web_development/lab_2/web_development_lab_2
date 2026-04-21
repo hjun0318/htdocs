@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Web Development: Basic HTML</title>
+    </head>
+    <body>
+        This is a very basic webpage.
+        <b>This text will be displayed in bold</b>
+        <p>This is a paragraph</p>
+        <p>THis is another paragraph.</p>
+        <p>This <br> is a para<br>graph with line breaks</p>
+        <big>This is a big text</big> <br>
+        <em>This is an emphasized text</em> <br>
+        <i>This is an italic text</i> <br>
+        <small>This is a small text</small> <br>
+        <strong>This is a strong text</strong> <br>
+        <sub>This is a subscripted text</sub> <br>
+        <sup>This is a superscripted text</sup> <br>
+        <ins>This is an inserted text</ins> <br>
+        <del>This is a deleted text</del> <br>
+    </body>
+</html>

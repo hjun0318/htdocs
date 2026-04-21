@@ -1,0 +1,311 @@
+body {
+    background-color: rgba(50, 50, 50, 1);
+    font-family: 'Kanit';
+    font-weight: 10;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+h1 {
+    color: rgb(255, 255, 255);
+    font-size: 300%;
+    font-weight: 900;
+}
+
+h2 {
+    color: rgb(255, 255, 255);
+    margin: 0;
+}
+
+button{
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    font-weight: 900;
+    margin: 0;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none !important;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0;
+}
+
+p {
+    color: rgb(255, 255, 255);
+}
+
+div {
+    display: flex;
+}
+
+table, tr, th {
+    color: white; 
+    border: 1px solid white; 
+    border-collapse: collapse;
+    padding: 5px;
+    text-align: left;
+    font-size: 15px;
+}
+
+footer {
+    height: fit-content;
+    background-color: rgb(30, 30, 30);
+    color: white;
+    align-items: center;
+    gap: 20px;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+#table-main {
+    width: 15%;
+}
+
+#table-sub {
+    width: 40%;
+}
+
+caption {
+    font-weight: 600;
+    font-size: 25px;
+}
+
+section {
+    padding-bottom: 40px;
+}
+
+.topBarGlass {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    height: fit-content;
+    padding: 5px;
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(2px);
+    border-radius: 50px;
+    color: rgb(245, 245, 245);
+    box-shadow: inset 3px 3px 20px 0 rgba(255, 255, 255, 0.8),
+    inset -2px -2px 2px 1px rgba(255, 255, 255, 0.3), 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.2);;
+}
+
+#glass {
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(2px);
+    border-radius: 30vmin;
+    color: rgb(245, 245, 245);
+    box-shadow: inset 3px 3px 20px 0 rgba(255, 255, 255, 0.8),
+    inset -2px -2px 2px 1px rgba(255, 255, 255, 0.3), 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.2);;
+}
+
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
+.fit {
+  max-width: 99%;
+  max-height: 99%;
+}
+
+.topBar {
+    height: fit-content;
+    background-color: rgb(30, 30, 30);
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+.banner {
+    width: 100%;
+    height: 250px;
+    background-color: rgba(44, 62, 50, 1);  
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('assets/homepage-car-banner-3.jpg');
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center; 
+    flex-wrap: nowrap;
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.descriptionBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70%;
+    margin: 0 auto;
+}
+
+#to-left {
+    margin-right: auto;
+    gap: 10px;
+}
+
+#to-right {
+    margin-left: auto;
+    gap: 10px;
+}
+
+.sliderContainer {
+    height: fit-content;
+    width: 100%;
+    /* position: absolute; */
+    /* transform: translate(-50%, -50%); */
+    /* top: 90%; */
+    /* left: 50%; */
+    overflow: hidden;
+    border: 3px solid white;
+    border-radius: 3px;
+    /* box-shadow: 10px 25px 30px rgba(0, 0, 0, 0.3); */
+}
+
+.wrapper {
+    width: fit-content;
+    display: flex;
+    animation: slide 12s infinite;
+}
+
+.catalogue {
+    display: flex; 
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap; 
+    column-gap: 30px; 
+    row-gap: 20px;
+}
+
+@keyframes slide{
+    0%{
+        transform: translateX(0);
+    }
+    25%{
+        transform: translateX(0);
+    }
+    30%{
+        transform: translateX(-100%);
+    }
+    50%{
+        transform: translateX(-100%);
+    }
+    55%{
+        transform: translateX(-200%);
+    }
+    75%{
+        transform: translateX(-200%);
+    }
+    80%{
+        transform: translateX(-300%);
+    }
+    100%{
+        transform: translateX(-300%);
+    }
+}
+
+.product {
+    position: relative;
+}
+
+/* .product img {
+    height: 100%;
+    display: block;
+} */
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.7);
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 30px;
+
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.product:hover .overlay {
+    opacity: 1;
+}
+
+.product-id {
+    display: none;
+}
+
+.product-id:target {
+    display: block;
+}
+
+/* .slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Caption text
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.numbertext {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active {
+  background-color: #717171;
+}
+
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+@media only screen and (max-width: 300px) {
+  .text {font-size: 11px}
+} */
